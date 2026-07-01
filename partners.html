@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EZYNOS — Material Infrastructure</title>
+<meta name="description" content="We engineer everyday objects that last, and sell them at the price of the ones that don't. First market: pet hardgoods, €50bn.">
+<meta property="og:title" content="EZYNOS — Material Infrastructure">
+<meta property="og:description" content="Disposability is not a flaw. It is the business model. We broke the equation.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ezynos.com">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#FBFAF7;
+    --ink:#171717;
+    --ink-soft:#44443F;
+    --muted:#6B6B66;
+    --hair:#C9C6BD;
+    --accent:#1E9F8A;
+    --grot:"Helvetica Neue",Helvetica,Arial,sans-serif;
+    --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto;}}
+  body{background:var(--paper);color:var(--ink);font-family:var(--grot);line-height:1.5;-webkit-font-smoothing:antialiased;}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px;}
+  .label{font-family:var(--mono);font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);}
+  .rule{border:none;border-top:1px solid var(--hair);}
+  section{padding:72px 0;}
+  a{color:inherit;}
+  a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;}
+
+  /* Top bar */
+  header.top{padding:20px 0;}
+  .top-row{display:flex;justify-content:space-between;align-items:baseline;gap:16px;}
+  .wordmark{font-weight:700;letter-spacing:.42em;font-size:15px;}
+  .top-row .label a{text-decoration:none;}
+  .top-row .label a:hover{color:var(--accent);}
+
+  /* Hero */
+  .hero{padding:96px 0 88px;}
+  .manifesto{font-weight:700;font-size:clamp(34px,6.4vw,72px);line-height:1.08;letter-spacing:-.01em;max-width:21ch;}
+  .manifesto .verdict{color:var(--accent);}
+  .descriptor{margin-top:40px;font-size:clamp(16px,2vw,19px);color:var(--ink-soft);max-width:62ch;}
+
+  /* Readings */
+  .grid-2{display:grid;grid-template-columns:1.15fr 1px .85fr;gap:48px;align-items:start;}
+  .vline{background:var(--hair);width:1px;height:100%;}
+  .prose p{font-size:17px;margin-bottom:18px;max-width:58ch;}
+  .prose .punch{font-weight:700;}
+  .reading{margin-bottom:34px;}
+  .reading .num{font-weight:700;font-size:clamp(34px,4.5vw,46px);line-height:1.05;letter-spacing:-.01em;}
+  .reading .cap{display:block;margin-top:8px;}
+  .sec-verdict{margin-top:44px;font-weight:700;font-size:clamp(18px,2.4vw,22px);color:var(--accent);}
+  .sec-head{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:14px;}
+  h2{font-weight:700;font-size:clamp(26px,3.6vw,38px);letter-spacing:-.01em;margin:10px 0 36px;}
+
+  /* Proof columns */
+  .cols{display:grid;grid-template-columns:repeat(3,1fr);gap:0;}
+  .col{padding:0 32px;border-left:1px solid var(--hair);}
+  .col:first-child{padding-left:0;border-left:none;}
+  .col .num{font-weight:700;font-size:clamp(30px,3.8vw,42px);letter-spacing:-.01em;}
+  .col .cap{display:block;margin:8px 0 20px;}
+  .col ul{list-style:none;}
+  .col li{font-size:15px;padding:7px 0;border-top:1px solid transparent;}
+  .col li+li{border-top:1px solid var(--hair);}
+
+  /* Machine */
+  .machine-line{font-weight:700;font-size:clamp(22px,3.2vw,30px);max-width:30ch;line-height:1.25;}
+  .invoices{margin-top:40px;display:grid;grid-template-columns:repeat(3,1fr);gap:0;}
+  .inv{padding:0 32px;border-left:1px solid var(--hair);}
+  .inv:first-child{padding-left:0;border-left:none;}
+  .inv p{font-size:15.5px;margin-top:10px;color:var(--ink-soft);}
+  .inv strong{color:var(--ink);}
+
+  /* Scale ladder */
+  .ladder{margin-top:8px;}
+  .step{display:grid;grid-template-columns:200px 1fr;gap:28px;padding:22px 0;border-top:1px solid var(--hair);align-items:baseline;}
+  .step:last-child{border-bottom:1px solid var(--hair);}
+  .step .num{font-weight:700;font-size:clamp(24px,3vw,32px);letter-spacing:-.01em;white-space:nowrap;}
+  .step p{font-size:15.5px;color:var(--ink-soft);max-width:64ch;}
+  .step p strong{color:var(--ink);}
+  .source-note{margin-top:22px;max-width:70ch;}
+
+  /* Contact */
+  .contact h2{margin-bottom:18px;}
+  .contact p{font-size:17px;color:var(--ink-soft);max-width:58ch;margin-bottom:26px;}
+  .cta{display:inline-block;font-family:var(--mono);font-size:13px;letter-spacing:.18em;text-transform:uppercase;text-decoration:none;border:1px solid var(--ink);padding:14px 26px;color:var(--ink);}
+  .cta:hover{border-color:var(--accent);color:var(--accent);}
+
+  /* Cartouche footer */
+  footer.cartouche{padding:26px 0 40px;}
+  .cart-row{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-top:14px;}
+
+  @media (max-width:840px){
+    section{padding:54px 0;}
+    .hero{padding:64px 0 56px;}
+    .grid-2{grid-template-columns:1fr;gap:36px;}
+    .vline{display:none;}
+    .cols,.invoices{grid-template-columns:1fr;}
+    .col,.inv{padding:26px 0;border-left:none;border-top:1px solid var(--hair);}
+    .col:first-child,.inv:first-child{padding-top:0;border-top:none;}
+    .step{grid-template-columns:1fr;gap:8px;}
+  }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <div class="top-row">
+      <div class="wordmark">EZYNOS</div>
+      <div class="label"><a href="partners.html">For distributors &amp; brands &#8594;</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="mailto:david@ezynos.com">Seed 2026</a></div>
+    </div>
+  </div>
+</header>
+<div class="wrap"><hr class="rule"></div>
+
+<section class="hero">
+  <div class="wrap">
+    <h1 class="manifesto">Disposability is not a flaw. It is the business model. <span class="verdict">We broke the equation.</span></h1>
+    <p class="descriptor">We engineer everyday objects that last, and sell them at the price of the ones that don't. First market: pet hardgoods, €50bn.</p>
+  </div>
+</section>
+<div class="wrap"><hr class="rule"></div>
+
+<section id="crime">
+  <div class="wrap">
+    <div class="sec-head"><span class="label">The economics of throwaway</span><span class="label">EZY&#8209;WEB&#8209;V5 / 02</span></div>
+    <div class="grid-2">
+      <div class="prose">
+        <p>In premium industries, 10 to 15% of every price tag funds the R&amp;D that makes products last.</p>
+        <p>Below €50, that mechanism cannot exist. The margin is not there. So the entire everyday economy runs on the only profit engine left: replacement.</p>
+        <p class="punch">Objects are not designed to fail by accident. They are designed to be repurchased.</p>
+        <p>The mechanical consequence: some 200 megatonnes of CO2e every year, embedded in things the world buys again and again.</p>
+        <p class="sec-verdict">Nobody is guilty. Everybody is trapped.</p>
+      </div>
+      <div class="vline" aria-hidden="true"></div>
+      <div>
+        <div class="reading"><div class="num">10–15%</div><span class="label cap">Of a premium price tag funds durability R&amp;D</span></div>
+        <div class="reading"><div class="num">&lt; €50</div><span class="label cap">The threshold where that mechanism dies</span></div>
+        <div class="reading"><div class="num">≈ 200 Mt</div><span class="label cap">CO2e embedded every year · OECD / IRSG</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="wrap"><hr class="rule"></div>
+
+<section id="thesis">
+  <div class="wrap">
+    <div class="sec-head"><span class="label">Innovation by transposition</span><span class="label">EZY&#8209;WEB&#8209;V5 / 03</span></div>
+    <h2>The science already exists.</h2>
+    <div class="grid-2">
+      <div class="prose">
+        <p>The materials science that makes objects last for decades has been industrialized, qualified and amortized by automotive and aerospace, for over fifty years. It never reached everyday objects, because no one stands at the bridge between those industries and retail.</p>
+        <p class="punch">We do. We do not invent. We transpose science that other industries already paid for.</p>
+        <p>The R&amp;D the price tag could never fund was funded decades ago. We bring it down, and the output is not a concept: it is a finished object on a shelf, technically superior, at the price of the one it replaces.</p>
+        <p>Transposition is not copying. Every transposition ends in a proprietary formulation, protected at the molecular level, backed by 42 months of in&#8209;vivo durability data no fast follower can shortcut. The science is amortized. The formulations are ours.</p>
+      </div>
+      <div class="vline" aria-hidden="true"></div>
+      <div>
+        <div class="reading"><div class="num">Zero</div><span class="label cap">Invention risk · the science is qualified</span></div>
+        <div class="reading"><div class="num">Zero</div><span class="label cap">First&#8209;of&#8209;a&#8209;kind plants · fabless via Tier 1 capacity</span></div>
+        <div class="reading"><div class="num">Zero</div><span class="label cap">Green premium · durability at price parity</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="wrap"><hr class="rule"></div>
+
+<section id="proof">
+  <div class="wrap">
+    <div class="sec-head"><span class="label">Proof of principle</span><span class="label">EZY&#8209;WEB&#8209;V5 / 04</span></div>
+    <h2>Not projected. Realized.</h2>
+    <div class="cols">
+      <div class="col">
+        <span class="label">Revenue economics</span>
+        <div class="num">€559K</div>
+        <span class="label cap">Cumulative revenue</span>
+        <ul>
+          <li>on €30K founder capital</li>
+          <li>42 months of execution</li>
+          <li>58% gross margin</li>
+          <li>26.7x LTV / CAC</li>
+          <li>0.17% return rate</li>
+        </ul>
+      </div>
+      <div class="col">
+        <span class="label">Impact economics</span>
+        <div class="num">20 t</div>
+        <span class="label cap">CO2e realized and verified</span>
+        <ul>
+          <li>13.3 kg CO2e avoided per unit</li>
+          <li>at price parity</li>
+          <li>negative abatement cost</li>
+          <li>SimaPro · IPCC GWP100a</li>
+        </ul>
+      </div>
+      <div class="col">
+        <span class="label">The constraint</span>
+        <div class="num">400</div>
+        <span class="label cap">Orders / month · deliberate cap</span>
+        <ul>
+          <li>two founders packing every box</li>
+          <li>demand exceeds capacity</li>
+          <li>the ceiling is a choice, not a limit</li>
+        </ul>
+      </div>
+    </div>
+    <p class="sec-verdict">The seed does not buy proof. It buys throughput.</p>
+  </div>
+</section>
+<div class="wrap"><hr class="rule"></div>
+
+<section id="machine">
+  <div class="wrap">
+    <div class="sec-head"><span class="label">The machine</span><span class="label">EZY&#8209;WEB&#8209;V5 / 05</span></div>
+    <h2>The AWS of materials.</h2>
+    <p class="machine-line">We design the molecule. We write the playbook. We operate the standard.</p>
+    <div class="invoices">
+      <div class="inv">
+        <span class="label">Today</span>
+        <p><strong>Consumers</strong> buy our finished products online. €559K to date. That is what funds us.</p>
+      </div>
+      <div class="inv">
+        <span class="label">Next</span>
+        <p><strong>Distributors and brands</strong> buy finished product ranges, objects that last, selling at the same shelf price as the throwaway products they replace. We handle everything from molecule to delivered pallet. <a href="partners.html">See the deployment modes &#8594;</a></p>
+      </div>
+      <div class="inv">
+        <span class="label">Secondary geographies</span>
+        <p><strong>Manufacturers</strong> pay royalties for our formulations and production playbooks.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="wrap"><hr class="rule"></div>
+
+<section id="scale">
+  <div class="wrap">
+    <div class="sec-head"><span class="label">The scale</span><span class="label">EZY&#8209;WEB&#8209;V5 / 06</span></div>
+    <h2>Each number knows its nature.</h2>
+    <div class="ladder">
+      <div class="step"><div class="num">20 t</div><p><strong>Realized and verified.</strong> Avoided to date, in real deployment, SimaPro under IPCC GWP100a.</p></div>
+      <div class="step"><div class="num">5–10 Mt / yr</div><p><strong>First market pool.</strong> Pet hardgoods, cross&#8209;checked by two independent paths: material flows and unit economics.</p></div>
+      <div class="step"><div class="num">1 Mt+ / yr</div><p><strong>The wedge scenario.</strong> At just 5% value penetration, because durability captures the abatement pool roughly three times faster than market share.</p></div>
+      <div class="step"><div class="num">130–160 Mt / yr</div><p><strong>The addressable pool.</strong> Short&#8209;lived polymer and elastomer hardgoods embed some 200 MtCO2e per year (OECD plastics lifecycle data; global rubber flows excluding tires), at a realistic net avoidance of 75 to 80 percent. Above 300 Mt on the OECD 2060 trajectory.</p></div>
+    </div>
+    <p class="label source-note">Full methodology, sources and category build&#8209;up reserved for due diligence.</p>
+  </div>
+</section>
+<div class="wrap"><hr class="rule"></div>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="sec-head"><span class="label">Seed 2026</span><span class="label">EZY&#8209;WEB&#8209;V5 / 07</span></div>
+    <h2>Built on €30K. Raising to unlock throughput.</h2>
+    <p>Gender&#8209;balanced co&#8209;CEO founding team. 15 years of elastomer science at Michelin. B&#8209;Corp certified, 83.2, while bootstrapped. Fabless by design, operating through existing Tier 1 automotive and aerospace capacity.</p>
+    <a class="cta" href="mailto:david@ezynos.com?subject=Investor%20memorandum%20request">Request the investor memorandum</a>
+    <p class="label" style="margin-top:22px;"><a href="partners.html" style="text-decoration:none;">Distributor or brand? See the deployment modes &#8594;</a></p>
+  </div>
+</section>
+
+<footer class="cartouche">
+  <div class="wrap">
+    <hr class="rule">
+    <div class="cart-row">
+      <span class="label">EZYNOS · Material infrastructure</span>
+      <span class="label">DOC EZY&#8209;WEB&#8209;V5 · REV 0.1 · JUN 2026</span>
+      <span class="label">© EZYNOS 2026</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Powered by EZYNOS — The AWS of materials</title>
+<meta name="description" content="For distributors and challenger brands. Compete head-on with the incumbents on durability and impact, at price parity, under your own name. We run everything from molecule to pallet.">
+<meta property="og:title" content="Powered by EZYNOS — The AWS of materials">
+<meta property="og:description" content="You consume the standard. We run the complexity.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ezynos.com/partners">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#FBFAF7;
+    --ink:#171717;
+    --ink-soft:#44443F;
+    --muted:#6B6B66;
+    --hair:#C9C6BD;
+    --accent:#1E9F8A;
+    --grot:"Helvetica Neue",Helvetica,Arial,sans-serif;
+    --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{background:var(--paper);color:var(--ink);font-family:var(--grot);line-height:1.5;-webkit-font-smoothing:antialiased;}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px;}
+  .label{font-family:var(--mono);font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);}
+  .tag{font-family:var(--mono);font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);}
+  .rule{border:none;border-top:1px solid var(--hair);}
+  section{padding:64px 0;}
+  a{color:inherit;}
+  a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;}
+
+  header.top{padding:20px 0;}
+  .top-row{display:flex;justify-content:space-between;align-items:baseline;gap:16px;}
+  .wordmark{font-weight:700;letter-spacing:.42em;font-size:15px;text-decoration:none;}
+  .top-row .label a{text-decoration:none;}
+  .top-row .label a:hover{color:var(--accent);}
+
+  .hero{padding:84px 0 72px;}
+  h1{font-weight:700;font-size:clamp(34px,6vw,64px);line-height:1.08;letter-spacing:-.01em;max-width:20ch;}
+  h1 .verdict{color:var(--accent);}
+  .descriptor{margin-top:32px;font-size:clamp(16px,2vw,19px);color:var(--ink-soft);max-width:62ch;}
+
+  h2{font-weight:700;font-size:clamp(24px,3.4vw,34px);letter-spacing:-.01em;margin:10px 0 12px;}
+  .sec-intro{font-size:16.5px;color:var(--ink-soft);max-width:62ch;margin-bottom:36px;}
+  .sec-head{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:14px;}
+
+  .grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:0;}
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:0;}
+  .cell{padding:0 28px;border-left:1px solid var(--hair);}
+  .cell:first-child{padding-left:0;border-left:none;}
+  .cell h3{font-size:16.5px;font-weight:700;margin:6px 0 10px;}
+  .cell p{font-size:14.5px;color:var(--ink-soft);}
+  .stack-note{margin-top:30px;max-width:72ch;}
+
+  .mode{display:grid;grid-template-columns:120px 1fr;gap:28px;padding:34px 0;border-top:1px solid var(--hair);}
+  .mode:last-of-type{border-bottom:1px solid var(--hair);}
+  .mode .idx{font-family:var(--mono);font-weight:500;font-size:15px;letter-spacing:.18em;color:var(--accent);}
+  .mode h3{font-size:clamp(19px,2.4vw,24px);font-weight:700;margin-bottom:10px;}
+  .mode p{font-size:15.5px;color:var(--ink-soft);max-width:62ch;}
+  .mode p strong{color:var(--ink);}
+  .mode .who{display:block;margin-bottom:8px;}
+
+  .cta-row{display:flex;gap:16px;flex-wrap:wrap;margin-top:26px;}
+  .cta{display:inline-block;font-family:var(--mono);font-size:13px;letter-spacing:.18em;text-transform:uppercase;text-decoration:none;border:1px solid var(--ink);padding:14px 26px;color:var(--ink);}
+  .cta:hover{border-color:var(--accent);color:var(--accent);}
+
+  .sov{font-weight:700;font-size:clamp(20px,3vw,28px);max-width:28ch;line-height:1.3;}
+  .sov .verdict{color:var(--accent);}
+  .contact p{font-size:17px;color:var(--ink-soft);max-width:58ch;margin-bottom:26px;}
+
+  footer.cartouche{padding:26px 0 40px;}
+  .cart-row{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-top:14px;}
+
+  .pain-prose p{font-size:16.5px;color:var(--ink-soft);max-width:64ch;margin-bottom:16px;}
+  .pain-prose .punch{font-weight:700;color:var(--ink);}
+  .pain-prose .verdict-line{font-weight:700;font-size:clamp(18px,2.4vw,22px);color:var(--accent);margin-top:12px;}
+
+  .capture{margin-top:26px;max-width:720px;}
+  .form-row{display:grid;grid-template-columns:1fr 1fr;gap:18px;}
+  .field{display:flex;flex-direction:column;gap:7px;margin-bottom:18px;}
+  .field label{font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);}
+  .field input,.field select,.field textarea{font-family:var(--grot);font-size:15px;color:var(--ink);background:#fff;border:1px solid var(--hair);padding:12px 14px;width:100%;border-radius:0;}
+  .field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--accent);}
+  .field textarea{resize:vertical;}
+  .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden;}
+  .form-btn{font-family:var(--mono);font-size:13px;letter-spacing:.18em;text-transform:uppercase;background:var(--ink);color:#fff;border:1px solid var(--ink);padding:15px 30px;cursor:pointer;margin-top:6px;}
+  .form-btn:hover{background:var(--accent);border-color:var(--accent);}
+  .form-btn:disabled{opacity:.55;cursor:default;}
+  .form-note{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-top:16px;}
+  .form-error{display:none;color:#B00020;font-size:14px;margin-top:12px;}
+  .form-success{display:none;font-weight:700;color:var(--accent);font-size:clamp(18px,2.2vw,22px);margin-top:18px;}
+
+  @media (max-width:840px){
+    section{padding:48px 0;}
+    .hero{padding:56px 0 48px;}
+    .grid-4,.grid-3,.form-row{grid-template-columns:1fr;}
+    .cell{padding:24px 0;border-left:none;border-top:1px solid var(--hair);}
+    .cell:first-child{padding-top:0;border-top:none;}
+    .mode{grid-template-columns:1fr;gap:10px;}
+  }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <div class="top-row">
+      <a class="wordmark" href="index.html">EZYNOS</a>
+      <div class="label"><a href="index.html">&#8592; Material infrastructure</a></div>
+    </div>
+  </div>
+</header>
+<div class="wrap"><hr class="rule"></div>
+
+<section class="hero">
+  <div class="wrap">
+    <span class="label">Powered by EZYNOS · For distributors and challenger brands</span>
+    <h1>The AWS of materials. <span class="verdict">You consume the standard. We run the complexity.</span></h1>
+    <p class="descriptor">What cloud infrastructure did for software, EZYNOS does for physical objects. You bring the brand and the audience. We bring what you cannot make: finished, certified products that outperform the incumbents on durability and on impact, at the same shelf price as the throwaway ones they replace, ready for your shelf under your own name.</p>
+  </div>
+</section>
+<div class="wrap"><hr class="rule"></div>
+
+<section id="pain">
+  <div class="wrap">
+    <div class="sec-head"><span class="label">The trap you already know</span><span class="label">EZY&#8209;PTR&#8209;V5 / 01</span></div>
+    <h2>You compete on marketing. You share the same materials.</h2>
+    <div class="pain-prose">
+      <p>If you distribute, you are captive. The dominant brands set your margin, and your own sustainability story waits on their decarbonation timeline, not yours.</p>
+      <p>If you are a challenger brand, you have the audience and the story, but you source from the same disposable factories as the incumbents. Your object is materially identical to theirs, however different your marketing. And you cannot out&#8209;engineer them, because below fifty euros durability R&amp;D does not exist.</p>
+      <p class="punch">Everyone competes brand against brand, on top of the same mediocre materials. That is not a market of quality. It is structural greenwashing.</p>
+      <p class="verdict-line">Nobody is guilty. Everybody is trapped.</p>
+    </div>
+  </div>
+</section>
+<div class="wrap"><hr class="rule"></div>
+
+<section id="answer">
+  <div class="wrap">
+    <div class="sec-head"><span class="label">The way out</span><span class="label">EZY&#8209;PTR&#8209;V5 / 02</span></div>
+    <h2>Come head&#8209;on. Even if you have never made a thing.</h2>
+    <p class="sec-intro">EZYNOS is the materials and manufacturing layer underneath your brand. You bring the brand, the audience, the shelf. We bring the one thing you cannot buy anywhere else at your price: objects engineered from transposed automotive and aerospace science, that beat the incumbents on the two axes they cannot match below fifty euros, technical performance and verified impact.</p>
+    <div class="grid-3">
+      <div class="cell">
+        <span class="label">Frontal</span>
+        <h3>Head&#8209;on, at price parity</h3>
+        <p>Outperform the market leaders on durability and on carbon, at the same shelf price, under your own name. No green premium to explain away.</p>
+      </div>
+      <div class="cell">
+        <span class="label">No factory needed</span>
+        <h3>We are what you cannot make</h3>
+        <p>You never owned a factory or a materials lab, and you do not need to. We run everything from molecule to delivered pallet. You own the brand and the customer.</p>
+      </div>
+      <div class="cell">
+        <span class="label">Impact, proven</span>
+        <h3>B&#8209;Corp compatible by design</h3>
+        <p>Every unit ships with a measured durability rating and a unit carbon certificate. Evidence, not claims, under a B&#8209;Corp certified standard.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="wrap"><hr class="rule"></div>
+
+<section id="ranges">
+  <div class="wrap">
+    <div class="sec-head"><span class="label">Product ranges</span><span class="label">EZY&#8209;PTR&#8209;V5 / 03</span></div>
+    <h2>Four ranges, one science.</h2>
+    <p class="sec-intro">Every range is engineered from the same transposed automotive and aerospace materials science, and ships under the same certificates.</p>
+    <div class="grid-4">
+      <div class="cell">
+        <span class="label">Range</span>
+        <h3>Toys</h3>
+        <p>Play objects engineered for the hardest user there is. Bite&#8209;grade elastomers, measured durability, return rates in fractions of a percent.</p>
+      </div>
+      <div class="cell">
+        <span class="label">Range</span>
+        <h3>Enrichment</h3>
+        <p>Cognitive and sensory objects that still work after months of daily use, because engagement only matters if the object survives it.</p>
+      </div>
+      <div class="cell">
+        <span class="label">Range</span>
+        <h3>Feeding</h3>
+        <p>Food distribution and feeding accessories in food&#8209;contact grade materials, built to be washed, dropped and refilled for years.</p>
+      </div>
+      <div class="cell">
+        <span class="label">Range</span>
+        <h3>Multi&#8209;function innovation</h3>
+        <p>Cross&#8209;category objects that only transposition makes possible: one product, several functions, one purchase instead of three.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="wrap"><hr class="rule"></div>
+
+<section id="standard">
+  <div class="wrap">
+    <div class="sec-head"><span class="label">The constant, in every range</span><span class="label">EZY&#8209;PTR&#8209;V5 / 04</span></div>
+    <h2>Every unit ships under the standard.</h2>
+    <div class="grid-4">
+      <div class="cell">
+        <span class="label">Material</span>
+        <h3>Proprietary formulation</h3>
+        <p>Engineered at the molecular level from automotive and aerospace grade science. Qualified, repeatable, protected.</p>
+      </div>
+      <div class="cell">
+        <span class="label">Traceability</span>
+        <h3>Certificate of origin</h3>
+        <p>Material and production origin documented per SKU, factory to shelf.</p>
+      </div>
+      <div class="cell">
+        <span class="label">Climate</span>
+        <h3>Unit carbon certificate</h3>
+        <p>Lifecycle assessment per SKU, SimaPro under IPCC GWP100a. Audit&#8209;ready scope 3 data for your CSRD reporting.</p>
+      </div>
+      <div class="cell">
+        <span class="label">Durability</span>
+        <h3>Measured durability rating</h3>
+        <p>In&#8209;vivo performance data, not laboratory promises.</p>
+      </div>
+    </div>
+    <p class="label stack-note">All ranges operated under B&#8209;Corp certified governance.</p>
+  </div>
+</section>
+<div class="wrap"><hr class="rule"></div>
+
+<section id="regions">
+  <div class="wrap">
+    <div class="sec-head"><span class="label">Production regions</span><span class="label">EZY&#8209;PTR&#8209;V5 / 05</span></div>
+    <h2>Three regions. Your call.</h2>
+    <p class="sec-intro">Like any infrastructure, the standard runs in regions. The formulation and the playbook are identical everywhere; the freight, the lead time and the footprint are not. The unit carbon certificate makes the impact of each region visible, so you decide your price and impact mix in full knowledge, and in full responsibility.</p>
+    <div class="grid-3">
+      <div class="cell">
+        <span class="tag">Region · EU</span>
+        <h3>Europe</h3>
+        <p>Shortest freight for European shelves, lowest logistics footprint, fastest replenishment.</p>
+      </div>
+      <div class="cell">
+        <span class="tag">Region · US</span>
+        <h3>United States</h3>
+        <p>Domestic supply for North American distribution, tariff&#8209;resilient by design.</p>
+      </div>
+      <div class="cell">
+        <span class="tag">Region · Asia</span>
+        <h3>Asia</h3>
+        <p>Cost&#8209;optimized capacity under the same EZYNOS specification and quality gates, in qualification as our next production region.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="wrap"><hr class="rule"></div>
+
+<section id="modes">
+  <div class="wrap">
+    <div class="sec-head"><span class="label">Deployment modes</span><span class="tag">&#8805; 2,500 units / year</span></div>
+    <h2>From your drawing board, or from ours.</h2>
+    <p class="sec-intro">From 2,500 units per year, your range is engineered and produced to order, in the region you choose. Four ways in, one standard underneath.</p>
+
+    <div class="mode">
+      <div class="idx">MODE 01</div>
+      <div>
+        <h3>Build to print</h3>
+        <span class="label who">You bring the design</span>
+        <p>You have the product idea. We engineer it under the standard, transpose the right formulation, qualify the factory, and deliver <strong>finished, certified objects</strong> ready for your shelf.</p>
+      </div>
+    </div>
+
+    <div class="mode">
+      <div class="idx">MODE 02</div>
+      <div>
+        <h3>Design to deploy</h3>
+        <span class="label who">We design from your market</span>
+        <p>You bring your targets and personas. We design the range, engineer it, and deliver it <strong>under your brand</strong>. Your customers see you. The standard works underneath.</p>
+      </div>
+    </div>
+
+    <div class="mode">
+      <div class="idx">MODE 03</div>
+      <div>
+        <h3>Full range creation</h3>
+        <span class="label who">We create design and narrative</span>
+        <p>A shelf&#8209;ready range, <strong>story included</strong>: product design, naming, claims grounded in the certificates, and the launch narrative. You plug it into your channel.</p>
+      </div>
+    </div>
+
+    <div class="mode">
+      <div class="idx">MODE 04</div>
+      <div>
+        <h3>Signature series</h3>
+        <span class="label who">Limited co&#8209;creations</span>
+        <p>Limited ranges co&#8209;created with <strong>world&#8209;renowned industrial designers</strong> from the automotive world. Halo products that carry the category, engineered like the cars they grew up in.</p>
+      </div>
+    </div>
+    <div class="cta-row">
+      <a class="cta" href="mailto:david@ezynos.com?subject=Co-build%20conversation%20%C2%B7%20Deployment%20modes">Discuss your range with a founder</a>
+    </div>
+  </div>
+</section>
+<div class="wrap"><hr class="rule"></div>
+
+<section id="premium">
+  <div class="wrap">
+    <div class="sec-head"><span class="label">Premium &amp; maisons</span><span class="label">EZY&#8209;PTR&#8209;V5 / 06</span></div>
+    <h2>Built to luxury tolerances.</h2>
+    <div class="grid-3">
+      <div class="cell">
+        <span class="label">Premium option</span>
+        <h3>Full product LCA</h3>
+        <p>For premium ranges, the unit carbon certificate extends to a complete lifecycle assessment of your product: modeled in SimaPro under IPCC GWP100a, verified by an independent practitioner. Evidence&#8209;grade material for your reporting, and for every claim your storytelling makes.</p>
+      </div>
+      <div class="cell">
+        <span class="label">Quality system</span>
+        <h3>Luxury&#8209;grade QA, by inheritance</h3>
+        <p>Our quality system descends from automotive and aerospace, where tolerances are stricter than anywhere in consumer goods. Qualification gates, batch&#8209;level traceability, material and dimensional controls at every step.</p>
+      </div>
+      <div class="cell">
+        <span class="label">Discretion</span>
+        <h3>Controlled small series</h3>
+        <p>Limited runs, confidentiality by design, and a standard that carries a maison's name without ever competing with it. Luxury is not an adaptation for us. It is where the science comes from.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="wrap"><hr class="rule"></div>
+
+<section id="catalog">
+  <div class="wrap">
+    <div class="sec-head"><span class="label">Ready&#8209;made catalog</span><span class="tag">&lt; 2,500 units / year</span></div>
+    <h2>Start small. Start now.</h2>
+    <p class="sec-intro">Below 2,500 units per year, choose from our existing catalog of finished products, produced in the EU and already proven on the shelf. Available direct today, with the professional wholesale platforms Faire and Ankorstore activating as we scale. No engineering project required.</p>
+    <div class="cta-row">
+      <a class="cta" href="mailto:david@ezynos.com?subject=Ready-made%20catalog%20access">Request catalog access</a>
+    </div>
+  </div>
+</section>
+<div class="wrap"><hr class="rule"></div>
+
+<section>
+  <div class="wrap">
+    <p class="sov">Your brand, your shelf, your margin. <span class="verdict">The complexity is ours.</span></p>
+  </div>
+</section>
+<div class="wrap"><hr class="rule"></div>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="sec-head"><span class="label">Co&#8209;build</span><span class="label">EZY&#8209;PTR&#8209;V5 / 07</span></div>
+    <h2>Built with partners, not for them.</h2>
+    <p>The best ranges do not start with a supply contract. They start with a conversation about what to build together. If your category runs on objects that are bought again and again, put your brand on the list and we will come back to you personally.</p>
+
+    <form id="waitform" class="capture" action="REPLACE_WITH_YOUR_FORM_ENDPOINT" method="POST" novalidate>
+      <div class="form-row">
+        <div class="field">
+          <label for="wf-brand">Brand or company</label>
+          <input id="wf-brand" name="brand" type="text" autocomplete="organization" required>
+        </div>
+        <div class="field">
+          <label for="wf-email">Work email</label>
+          <input id="wf-email" name="email" type="email" autocomplete="email" required>
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="field">
+          <label for="wf-type">You are</label>
+          <select id="wf-type" name="profile">
+            <option value="">Select</option>
+            <option>Distributor</option>
+            <option>Challenger brand</option>
+            <option>Established brand</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="wf-cat">Category</label>
+          <input id="wf-cat" name="category" type="text" placeholder="e.g. pet, home, sport">
+        </div>
+      </div>
+      <div class="field">
+        <label for="wf-msg">What you are looking to build (optional)</label>
+        <textarea id="wf-msg" name="message" rows="3"></textarea>
+      </div>
+      <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <input type="hidden" name="_subject" value="EZYNOS partners — new waiting list entry">
+      <button class="form-btn" type="submit">Join the waiting list</button>
+      <p class="form-error" id="wf-error">Something went wrong. Please email david@ezynos.com directly.</p>
+      <p class="form-note">No spam. A founder replies personally.</p>
+    </form>
+    <p class="form-success" id="wf-success">You are on the list. A founder will be in touch personally.</p>
+    <p class="label" style="margin-top:22px;"><a href="mailto:david@ezynos.com?subject=Co-build%20conversation" style="text-decoration:none;">Or email a founder directly &#8594;</a></p>
+  </div>
+</section>
+
+<footer class="cartouche">
+  <div class="wrap">
+    <hr class="rule">
+    <div class="cart-row">
+      <span class="label">EZYNOS · Powered by EZYNOS</span>
+      <span class="label">DOC EZY&#8209;PTR&#8209;V5 · REV 0.2 · JUN 2026</span>
+      <span class="label">© EZYNOS 2026</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var f = document.getElementById('waitform');
+  if(!f) return;
+  f.addEventListener('submit', function(e){
+    e.preventDefault();
+    var err = document.getElementById('wf-error');
+    err.style.display = 'none';
+    var brand = f.brand.value.trim();
+    var email = f.email.value.trim();
+    if(!brand || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)){
+      err.textContent = 'Please enter your brand and a valid email.';
+      err.style.display = 'block';
+      return;
+    }
+    if(f._gotcha && f._gotcha.value){ return; }
+    var btn = f.querySelector('.form-btn');
+    btn.disabled = true; btn.textContent = 'Sending...';
+    fetch(f.action, { method:'POST', body:new FormData(f), headers:{'Accept':'application/json'} })
+      .then(function(r){
+        if(r.ok){
+          f.style.display = 'none';
+          document.getElementById('wf-success').style.display = 'block';
+        } else { throw new Error('bad status'); }
+      })
+      .catch(function(){
+        btn.disabled = false; btn.textContent = 'Join the waiting list';
+        err.textContent = 'Something went wrong. Please email david@ezynos.com directly.';
+        err.style.display = 'block';
+      });
+  });
+})();
+</script>
+
+</body>
+</html>
